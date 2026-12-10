@@ -1,0 +1,101 @@
+<!doctype html>
+<!-- Taller al Día © 2026. Todos los derechos reservados. Prohibida la copia, la distribución y la modificación sin autorización escrita. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Taller al Día · La app para tu taller mecánico</title>
+<meta name="description" content="Órdenes por placa, cobros en dólares y bolívares y avisos por WhatsApp. Funciona sin internet. 14 días gratis.">
+<meta name="theme-color" content="#101317">
+<link rel="icon" href="app/icono-192.png">
+<meta property="og:title" content="Taller al Día">
+<meta property="og:description" content="La app para tu taller mecánico: órdenes por placa, cobros en $ y Bs, avisos por WhatsApp. 14 días gratis.">
+<meta property="og:image" content="medios/portada.jpg">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#101317;color:#f5f4f1;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ancho{max-width:1040px;margin:0 auto;padding:0 22px}
+header{padding:22px 0;border-bottom:1px solid rgba(182,147,90,.35)}
+.marca{display:flex;align-items:center;gap:12px;font-weight:650;font-size:19px;letter-spacing:-.01em}
+.marca svg{width:34px;height:34px}
+.hero{padding:56px 0 40px;display:grid;gap:36px;align-items:center}
+.etq{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#c9a66b}
+h1{font-size:clamp(38px,7.5vw,64px);line-height:1.04;letter-spacing:-.035em;margin:14px 0 0;font-weight:750}
+h1 em{font-style:normal;color:#3ecf8e}
+.sub{font-size:19px;color:#bfc2c8;margin:18px 0 0;max-width:34em}
+.botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:17px}
+.btn.p{background:#3ecf8e;color:#0c0e11}
+.btn.s{border:1px solid rgba(245,244,241,.28)}
+.nota{font-size:14px;color:#9297a0;margin-top:14px}
+.hero img{width:100%;height:auto;max-width:420px;border-radius:28px;box-shadow:0 0 0 1px rgba(201,166,107,.45),0 30px 80px rgba(0,0,0,.5);display:block;margin:0 auto}
+section{padding:44px 0;border-top:1px solid rgba(255,255,255,.08)}
+h2{font-size:28px;letter-spacing:-.025em;margin:8px 0 22px}
+.rejilla{display:grid;gap:14px}
+.caja{background:#171b20;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:20px}
+.caja b{display:block;font-size:18px;margin-bottom:4px}
+.caja span{color:#bfc2c8;font-size:16px}
+ol{margin:0;padding-left:22px;color:#bfc2c8}
+ol li{margin:6px 0}
+.precio{font-size:44px;font-weight:750;letter-spacing:-.03em}
+.precio small{font-size:17px;font-weight:500;color:#bfc2c8;letter-spacing:0}
+footer{padding:30px 0 50px;color:#9297a0;font-size:14px;border-top:1px solid rgba(182,147,90,.35)}
+@media(min-width:820px){.hero{grid-template-columns:1.15fr .85fr;padding:80px 0 60px}.rejilla{grid-template-columns:repeat(3,1fr)}.dos{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="ancho"><div class="marca">
+<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="1.5" y="1.5" width="97" height="97" rx="24" fill="#171b20" stroke="#c9a66b" stroke-opacity=".7" stroke-width="2"/><path d="M50 21l25 14.5v29L50 79 25 64.5v-29z" fill="#22c55e"/><circle cx="50" cy="50" r="12.5" fill="#171b20"/></svg>
+Taller al Día</div></div></header>
+
+<main class="ancho">
+<div class="hero">
+  <div>
+    <div class="etq">Para talleres mecánicos</div>
+    <h1>Tu taller, <em>al día.</em></h1>
+    <p class="sub">Cada carro por su placa, la cuenta en dólares y bolívares, los abonos sumados y el aviso al cliente por WhatsApp con un toque. Funciona sin internet.</p>
+    <div class="botones">
+      <a class="btn p" href="app/">Abrir la app · 14 días gratis</a>
+      <a class="btn s" href="app/demo.html">Ver la demo</a>
+    </div>
+    <p class="nota">Sin tarjeta y sin registro. Después de la prueba: 15 USD al mes, sin contrato.</p>
+  </div>
+  <img src="medios/portada.jpg" alt="Taller al Día en el teléfono: lista de carros por placa" width="1080" height="1350">
+</div>
+
+<section>
+  <div class="etq">Qué hace</div>
+  <h2>Menos cuaderno, más control</h2>
+  <div class="rejilla">
+    <div class="caja"><b>Órdenes por placa</b><span>Buscas la placa y ves el carro, el cliente, lo que se le hizo y lo que debe.</span></div>
+    <div class="caja"><b>Cobros en $ y Bs</b><span>Efectivo, Pago Móvil, Zelle o Binance. Con la tasa del día, la cuenta sale sola.</span></div>
+    <div class="caja"><b>Abonos sin enredos</b><span>Cada abono queda anotado y siempre sabes cuánto falta.</span></div>
+    <div class="caja"><b>Avisos por WhatsApp</b><span>Presupuesto, «ya está listo» y recibo: mensaje escrito, tú solo tocas enviar.</span></div>
+    <div class="caja"><b>Clientes que vuelven</b><span>Te recuerda a quién le toca el cambio de aceite o la revisión.</span></div>
+    <div class="caja"><b>Caja del día</b><span>Cuánto entró hoy, por cuál medio y quién te debe.</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="etq">Instalación</div>
+  <h2>Se instala en un minuto</h2>
+  <div class="rejilla dos">
+    <div class="caja"><b>Android (Chrome)</b><ol><li>Toca «Abrir la app».</li><li>Toca los tres puntos ⋮ de arriba.</li><li>Elige «Agregar a pantalla principal» o «Instalar app».</li></ol></div>
+    <div class="caja"><b>iPhone (Safari)</b><ol><li>Toca «Abrir la app» desde Safari.</li><li>Toca el botón Compartir.</li><li>Elige «Agregar a inicio».</li></ol></div>
+  </div>
+  <p class="nota">Queda con su ícono, como cualquier aplicación, y sigue abriendo sin conexión. Los datos de tu taller se guardan en tu propio teléfono.</p>
+</section>
+
+<section>
+  <div class="etq">Precio</div>
+  <h2>Una mensualidad pequeña</h2>
+  <div class="precio">15 USD <small>al mes · 14 días gratis · sin contrato</small></div>
+  <div class="botones"><a class="btn p" href="app/">Empezar la prueba</a></div>
+</section>
+</main>
+
+<footer><div class="ancho">© 2026 Taller al Día. Todos los derechos reservados. · <a href="app/terminos.html">Términos de uso</a></div></footer>
+</body>
+</html>
