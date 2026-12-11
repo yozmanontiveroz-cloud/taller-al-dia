@@ -1,6 +1,6 @@
 /* Taller al Día — service worker. Guarda la app en el equipo en la primera visita para que abra sin conexión.
    Solo sirve archivos de su misma carpeta; los datos del taller no pasan por aquí. */
-var VERSION = "8c360909b8ba";
+var VERSION = "3183b9b18c35";
 var CACHE = "taller-al-dia-" + VERSION;
 var ARCHIVOS = ["demo.html", "icono-192.png", "icono-512.png", "index.html", "manifest.webmanifest", "terminos.html"];
 
