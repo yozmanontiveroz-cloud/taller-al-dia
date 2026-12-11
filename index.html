@@ -41,8 +41,17 @@ ol{margin:0;padding-left:22px;color:#bfc2c8}
 ol li{margin:6px 0}
 .precio{font-size:44px;font-weight:750;letter-spacing:-.03em}
 .precio small{font-size:17px;font-weight:500;color:#bfc2c8;letter-spacing:0}
+.video{display:grid;gap:26px;align-items:center}
+.video video{width:100%;max-width:300px;height:auto;border-radius:24px;display:block;margin:0 auto;background:#0c0e11;box-shadow:0 0 0 1px rgba(201,166,107,.45),0 24px 60px rgba(0,0,0,.45)}
+.video ol{font-size:18px}
+details{border-bottom:1px solid rgba(255,255,255,.1);padding:4px 0}
+summary{cursor:pointer;font-weight:650;font-size:18px;padding:14px 28px 14px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:24px;font-weight:400;color:#c9a66b}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 16px;color:#bfc2c8;max-width:40em}
 footer{padding:30px 0 50px;color:#9297a0;font-size:14px;border-top:1px solid rgba(182,147,90,.35)}
-@media(min-width:820px){.hero{grid-template-columns:1.15fr .85fr;padding:80px 0 60px}.rejilla{grid-template-columns:repeat(3,1fr)}.dos{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:820px){.hero{grid-template-columns:1.15fr .85fr;padding:80px 0 60px}.rejilla{grid-template-columns:repeat(3,1fr)}.dos{grid-template-columns:repeat(2,1fr)}.video{grid-template-columns:300px 1fr;gap:48px}}
 </style>
 </head>
 <body>
@@ -79,6 +88,15 @@ Taller al Día</div></div></header>
 </section>
 
 <section>
+  <div class="etq">Cómo funciona</div>
+  <h2>Mírala en 17 segundos</h2>
+  <div class="video">
+    <video controls playsinline muted preload="none" poster="medios/reel-poster.jpg" width="1080" height="1920"><source src="medios/como-funciona.mp4" type="video/mp4"></video>
+    <ol><li>Llega el carro y anotas la placa.</li><li>Sumas repuestos y mano de obra: el total sale solo.</li><li>Cobras en dólares o bolívares y los abonos quedan anotados.</li><li>Le avisas al cliente por WhatsApp con un toque.</li><li>Cierras el día con la caja clara.</li></ol>
+  </div>
+</section>
+
+<section>
   <div class="etq">Instalación</div>
   <h2>Se instala en un minuto</h2>
   <div class="rejilla dos">
@@ -93,6 +111,16 @@ Taller al Día</div></div></header>
   <h2>Una mensualidad pequeña</h2>
   <div class="precio">15 USD <small>al mes · 14 días gratis · sin contrato</small></div>
   <div class="botones"><a class="btn p" href="app/">Empezar la prueba</a></div>
+</section>
+
+<section>
+  <div class="etq">Sin letra pequeña</div>
+  <h2>Lo que vas a querer saber</h2>
+  <details><summary>¿Qué pasa cuando terminan los 14 días?</summary><p>Decides tú. Si sigues, pagas la mensualidad y recibes un código que activa la app por un mes. Si no, no se cobra nada: puedes seguir viendo todo lo que anotaste y guardar tu respaldo, pero no anotar cosas nuevas.</p></details>
+  <details><summary>¿Tengo que dar una tarjeta o registrarme?</summary><p>No. Abres la app, pones el nombre de tu taller y empiezas. No pide correo, tarjeta ni contraseña.</p></details>
+  <details><summary>¿Cómo se paga?</summary><p>15 USD al mes por Zelle, Binance o Pago Móvil. No hay contrato ni permanencia: pagas el mes que la usas.</p></details>
+  <details><summary>¿Dónde quedan los datos de mi taller?</summary><p>En tu propio teléfono. No se suben a ningún servidor. Desde Ajustes guardas un respaldo en un archivo y te lo envías por WhatsApp o correo; con ese archivo recuperas todo si cambias de equipo.</p></details>
+  <details><summary>¿Funciona si se va la luz o la señal?</summary><p>Sí. Una vez instalada abre y anota sin conexión. Solo necesitas señal para enviar los mensajes de WhatsApp.</p></details>
 </section>
 </main>
 
